@@ -18,7 +18,7 @@ export const UI_TEXT = {
   SHIFT_LABEL: "02. Selección de turno",
   SPOTS_REMAINING: "cupos disponibles",
   SHIFT_FULL: "Turno completo",
-  GUESTS_LABEL: "03. ¿Cuantas personas estarán en su grupo?",
+  GUESTS_LABEL: "03. ¿Reserva para cuantas personas?",
   GUEST_OPTIONS: [1, 2,],
   SUBMIT_BUTTON: "Confirmar Registro",
   SUBMITTING: "Procesando...",
